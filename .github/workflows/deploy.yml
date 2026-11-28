@@ -1,0 +1,45 @@
+name: Publish portfolio
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      BASE_URL: ${{ vars.BASE_URL || format('/{0}/', github.event.repository.name) }}
+      VITE_SITE_URL: ${{ vars.VITE_SITE_URL }}
+      VITE_GITHUB_PROFILE: ${{ vars.VITE_GITHUB_PROFILE }}
+      VITE_GITHUB_REPO: ${{ vars.VITE_GITHUB_REPO }}
+      VITE_CV_EN: ${{ vars.VITE_CV_EN }}
+      VITE_CV_FR: ${{ vars.VITE_CV_FR }}
+      VITE_CV_AR: ${{ vars.VITE_CV_AR }}
+      VITE_SHOW_PHONE: ${{ vars.VITE_SHOW_PHONE }}
+      VITE_ANALYTICS_ENDPOINT: ${{ vars.VITE_ANALYTICS_ENDPOINT }}
+      CI_STRICT_PLACEHOLDERS: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm size
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: deployment

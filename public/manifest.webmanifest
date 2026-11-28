@@ -1,0 +1,7 @@
+{
+  "name": "Ratneshwar Pal Portfolio",
+  "short_name": "RP Portfolio",
+  "start_url": "./",
+  "display": "standalone",
+  "icons": [{"src":"favicon.svg","sizes":"any","type":"image/svg+xml"}]
+}

@@ -1,0 +1,4 @@
+pnpm typecheck
+pnpm tokens:check
+pnpm i18n:check
+pnpm lint

@@ -1,0 +1,311 @@
+{
+  "ref": {
+    "bg": {
+      "$type": "color",
+      "$value": "#fafaf7",
+      "$description": "Light palette value for bg"
+    },
+    "darkBg": {
+      "$type": "color",
+      "$value": "#0e0e12",
+      "$description": "Dark palette value for bg"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#f0eee7",
+      "$description": "Light palette value for surface"
+    },
+    "darkSurface": {
+      "$type": "color",
+      "$value": "#17171d",
+      "$description": "Dark palette value for surface"
+    },
+    "chip": {
+      "$type": "color",
+      "$value": "#edebe4",
+      "$description": "Light palette value for chip"
+    },
+    "darkChip": {
+      "$type": "color",
+      "$value": "#26262f",
+      "$description": "Dark palette value for chip"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "#111114",
+      "$description": "Light palette value for text"
+    },
+    "darkText": {
+      "$type": "color",
+      "$value": "#f1f0f5",
+      "$description": "Dark palette value for text"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "#44444d",
+      "$description": "Light palette value for body"
+    },
+    "darkBody": {
+      "$type": "color",
+      "$value": "#d0cfd8",
+      "$description": "Dark palette value for body"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "#5b5b66",
+      "$description": "Light palette value for muted"
+    },
+    "darkMuted": {
+      "$type": "color",
+      "$value": "#b0afbf",
+      "$description": "Dark palette value for muted"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#e1ded5",
+      "$description": "Light palette value for border"
+    },
+    "darkBorder": {
+      "$type": "color",
+      "$value": "#383840",
+      "$description": "Dark palette value for border"
+    },
+    "edge": {
+      "$type": "color",
+      "$value": "#d6d3ca",
+      "$description": "Light palette value for edge"
+    },
+    "darkEdge": {
+      "$type": "color",
+      "$value": "#575664",
+      "$description": "Dark palette value for edge"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#3d3bf3",
+      "$description": "Light palette value for accent"
+    },
+    "accentText": {
+      "$type": "color",
+      "$value": "#3d3bf3",
+      "$description": "Light palette value for accentText"
+    },
+    "darkAccentText": {
+      "$type": "color",
+      "$value": "#a5a4ff",
+      "$description": "Dark palette value for accentText"
+    },
+    "onAccent": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "Light palette value for onAccent"
+    },
+    "lime": {
+      "$type": "color",
+      "$value": "#d4ff4f",
+      "$description": "Light palette value for lime"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "#111114",
+      "$description": "Light palette value for inverse"
+    },
+    "darkInverse": {
+      "$type": "color",
+      "$value": "#17171d",
+      "$description": "Dark palette value for inverse"
+    },
+    "inverseText": {
+      "$type": "color",
+      "$value": "#f1f1f4",
+      "$description": "Light palette value for inverseText"
+    },
+    "inverseMuted": {
+      "$type": "color",
+      "$value": "#a9a9b6",
+      "$description": "Light palette value for inverseMuted"
+    },
+    "inverseEdge": {
+      "$type": "color",
+      "$value": "#4a4a57",
+      "$description": "Light palette value for inverseEdge"
+    },
+    "portrait": {
+      "$type": "color",
+      "$value": "#26262e",
+      "$description": "Light palette value for portrait"
+    },
+    "darkPortrait": {
+      "$type": "color",
+      "$value": "#252530",
+      "$description": "Dark palette value for portrait"
+    },
+    "stat": {
+      "$type": "color",
+      "$value": "#1d1d24",
+      "$description": "Light palette value for stat"
+    },
+    "darkStat": {
+      "$type": "color",
+      "$value": "#26262f",
+      "$description": "Dark palette value for stat"
+    },
+    "green": {
+      "$type": "color",
+      "$value": "#16a34a",
+      "$description": "Light palette value for green"
+    },
+    "timeline": {
+      "$type": "color",
+      "$value": "#b9b6ab",
+      "$description": "Light palette value for timeline"
+    },
+    "darkTimeline": {
+      "$type": "color",
+      "$value": "#7e7a70",
+      "$description": "Dark palette value for timeline"
+    },
+    "graphite": {
+      "$type": "color",
+      "$value": "#3f3f4a",
+      "$description": "Light palette value for graphite"
+    },
+    "stone": {
+      "$type": "color",
+      "$value": "#b9b6ab",
+      "$description": "Light palette value for stone"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "#3d3bf3",
+      "$description": "Light palette value for focus"
+    },
+    "darkFocus": {
+      "$type": "color",
+      "$value": "#a5a4ff",
+      "$description": "Dark palette value for focus"
+    },
+    "layout": {
+      "page": {
+        "$type": "string",
+        "$value": "70rem"
+      },
+      "gutter": {
+        "$type": "string",
+        "$value": "1.5rem"
+      },
+      "header": {
+        "$type": "string",
+        "$value": "4.5rem"
+      },
+      "heroTop": {
+        "$type": "string",
+        "$value": "5rem"
+      },
+      "heroGap": {
+        "$type": "string",
+        "$value": "4.5rem"
+      },
+      "profile": {
+        "$type": "string",
+        "$value": "24.75rem"
+      },
+      "section": {
+        "$type": "string",
+        "$value": "4rem"
+      },
+      "showcase": {
+        "$type": "string",
+        "$value": "4.5rem"
+      },
+      "side": {
+        "$type": "string",
+        "$value": "16rem"
+      },
+      "layoutGap": {
+        "$type": "string",
+        "$value": "2rem"
+      },
+      "cardGap": {
+        "$type": "string",
+        "$value": "1.25rem"
+      },
+      "radiusCard": {
+        "$type": "string",
+        "$value": "1.5rem"
+      },
+      "radiusPanel": {
+        "$type": "string",
+        "$value": "2rem"
+      },
+      "radiusProfile": {
+        "$type": "string",
+        "$value": "1.75rem"
+      },
+      "radiusTile": {
+        "$type": "string",
+        "$value": "1.25rem"
+      },
+      "radiusButton": {
+        "$type": "string",
+        "$value": ".75rem"
+      },
+      "radiusPill": {
+        "$type": "string",
+        "$value": "999rem"
+      },
+      "control": {
+        "$type": "string",
+        "$value": "2.75rem"
+      },
+      "headline": {
+        "$type": "string",
+        "$value": "clamp(2.35rem, 5vw, 4rem)"
+      },
+      "display": {
+        "$type": "string",
+        "$value": "clamp(2rem, 3.6vw, 2.85rem)"
+      },
+      "tag": {
+        "$type": "string",
+        "$value": ".8125rem"
+      },
+      "small": {
+        "$type": "string",
+        "$value": ".875rem"
+      },
+      "body": {
+        "$type": "string",
+        "$value": "1rem"
+      },
+      "lead": {
+        "$type": "string",
+        "$value": "1.125rem"
+      },
+      "title": {
+        "$type": "string",
+        "$value": "1.5rem"
+      },
+      "about": {
+        "$type": "string",
+        "$value": "1.625rem"
+      },
+      "metric": {
+        "$type": "string",
+        "$value": "clamp(1.4rem, 2.8vw, 2.25rem)"
+      },
+      "cardBand": {
+        "$type": "string",
+        "$value": "7.5rem"
+      },
+      "tracking": {
+        "$type": "string",
+        "$value": "-.047em"
+      },
+      "monogram": {
+        "$type": "string",
+        "$value": "clamp(2.35rem, 5.6vw, 4.5rem)"
+      }
+    }
+  }
+}

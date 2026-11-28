@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#f8f8f5" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <title>Ratneshwar Pal · Lead Full-Stack Engineer</title>
+    <script>(function(){var mode;try{mode=localStorage.getItem('theme')}catch{}document.documentElement.dataset.theme=mode==='light'||mode==='dark'?mode:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';var base='%BASE_URL%';if(location.pathname===base||location.pathname===base.slice(0,-1)){var saved;try{saved=localStorage.getItem('locale')}catch{}var supported=['en','fr','ar'];var browser=(navigator.languages||[navigator.language]).map(function(value){return value.toLowerCase().split('-')[0]}).find(function(value){return supported.includes(value)});location.replace(base+(supported.includes(saved)?saved:browser||'en')+'/'+location.search+location.hash)}})();</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/app/main.tsx"></script>
+  </body>
+</html>

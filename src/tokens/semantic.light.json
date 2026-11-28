@@ -1,0 +1,218 @@
+{
+  "sys": {
+    "bg": {
+      "$type": "color",
+      "$value": "{ref.bg}"
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "{ref.surface}"
+    },
+    "chip": {
+      "$type": "color",
+      "$value": "{ref.chip}"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{ref.text}"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{ref.body}"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "{ref.muted}"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{ref.border}"
+    },
+    "edge": {
+      "$type": "color",
+      "$value": "{ref.edge}"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "{ref.accent}"
+    },
+    "accentText": {
+      "$type": "color",
+      "$value": "{ref.accentText}"
+    },
+    "onAccent": {
+      "$type": "color",
+      "$value": "{ref.onAccent}"
+    },
+    "lime": {
+      "$type": "color",
+      "$value": "{ref.lime}"
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{ref.inverse}"
+    },
+    "inverseText": {
+      "$type": "color",
+      "$value": "{ref.inverseText}"
+    },
+    "inverseMuted": {
+      "$type": "color",
+      "$value": "{ref.inverseMuted}"
+    },
+    "inverseEdge": {
+      "$type": "color",
+      "$value": "{ref.inverseEdge}"
+    },
+    "portrait": {
+      "$type": "color",
+      "$value": "{ref.portrait}"
+    },
+    "stat": {
+      "$type": "color",
+      "$value": "{ref.stat}"
+    },
+    "green": {
+      "$type": "color",
+      "$value": "{ref.green}"
+    },
+    "timeline": {
+      "$type": "color",
+      "$value": "{ref.timeline}"
+    },
+    "graphite": {
+      "$type": "color",
+      "$value": "{ref.graphite}"
+    },
+    "stone": {
+      "$type": "color",
+      "$value": "{ref.stone}"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "{ref.focus}"
+    },
+    "layout": {
+      "page": {
+        "$type": "string",
+        "$value": "{ref.layout.page}"
+      },
+      "gutter": {
+        "$type": "string",
+        "$value": "{ref.layout.gutter}"
+      },
+      "header": {
+        "$type": "string",
+        "$value": "{ref.layout.header}"
+      },
+      "heroTop": {
+        "$type": "string",
+        "$value": "{ref.layout.heroTop}"
+      },
+      "heroGap": {
+        "$type": "string",
+        "$value": "{ref.layout.heroGap}"
+      },
+      "profile": {
+        "$type": "string",
+        "$value": "{ref.layout.profile}"
+      },
+      "section": {
+        "$type": "string",
+        "$value": "{ref.layout.section}"
+      },
+      "showcase": {
+        "$type": "string",
+        "$value": "{ref.layout.showcase}"
+      },
+      "side": {
+        "$type": "string",
+        "$value": "{ref.layout.side}"
+      },
+      "layoutGap": {
+        "$type": "string",
+        "$value": "{ref.layout.layoutGap}"
+      },
+      "cardGap": {
+        "$type": "string",
+        "$value": "{ref.layout.cardGap}"
+      },
+      "radiusCard": {
+        "$type": "string",
+        "$value": "{ref.layout.radiusCard}"
+      },
+      "radiusPanel": {
+        "$type": "string",
+        "$value": "{ref.layout.radiusPanel}"
+      },
+      "radiusProfile": {
+        "$type": "string",
+        "$value": "{ref.layout.radiusProfile}"
+      },
+      "radiusTile": {
+        "$type": "string",
+        "$value": "{ref.layout.radiusTile}"
+      },
+      "radiusButton": {
+        "$type": "string",
+        "$value": "{ref.layout.radiusButton}"
+      },
+      "radiusPill": {
+        "$type": "string",
+        "$value": "{ref.layout.radiusPill}"
+      },
+      "control": {
+        "$type": "string",
+        "$value": "{ref.layout.control}"
+      },
+      "headline": {
+        "$type": "string",
+        "$value": "{ref.layout.headline}"
+      },
+      "display": {
+        "$type": "string",
+        "$value": "{ref.layout.display}"
+      },
+      "tag": {
+        "$type": "string",
+        "$value": "{ref.layout.tag}"
+      },
+      "small": {
+        "$type": "string",
+        "$value": "{ref.layout.small}"
+      },
+      "body": {
+        "$type": "string",
+        "$value": "{ref.layout.body}"
+      },
+      "lead": {
+        "$type": "string",
+        "$value": "{ref.layout.lead}"
+      },
+      "title": {
+        "$type": "string",
+        "$value": "{ref.layout.title}"
+      },
+      "about": {
+        "$type": "string",
+        "$value": "{ref.layout.about}"
+      },
+      "metric": {
+        "$type": "string",
+        "$value": "{ref.layout.metric}"
+      },
+      "cardBand": {
+        "$type": "string",
+        "$value": "{ref.layout.cardBand}"
+      },
+      "tracking": {
+        "$type": "string",
+        "$value": "{ref.layout.tracking}"
+      },
+      "monogram": {
+        "$type": "string",
+        "$value": "{ref.layout.monogram}"
+      }
+    }
+  }
+}

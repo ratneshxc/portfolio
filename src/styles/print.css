@@ -1,0 +1,123 @@
+@media print {
+  :root[data-theme] {
+    color-scheme: light;
+    --ds-sys-bg: white;
+    --ds-sys-text: black;
+    --ds-sys-body: black;
+    --ds-sys-muted: black;
+  }
+  .site-header,
+  .profile,
+  .actions,
+  .site-footer,
+  .card-band {
+    display: none;
+  }
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+  body {
+    font-size: 8pt;
+    line-height: 1.2;
+  }
+  .container {
+    inline-size: 100%;
+  }
+  .hero,
+  .editorial,
+  .credentials,
+  .contact-panel,
+  .work-grid {
+    display: block;
+    padding-block: 0;
+  }
+  .hero h1,
+  .work-head h2,
+  .contact-panel h2 {
+    font-size: 15pt;
+    color: black;
+  }
+  .hero-summary,
+  .about p,
+  .about .about-lead,
+  .contact-panel p,
+  .date {
+    font-size: 8pt;
+  }
+  .hero h1,
+  .hero-summary,
+  .highlights,
+  .editorial,
+  .work-head,
+  .credentials,
+  .contact-panel {
+    margin-block: 4pt;
+  }
+  .highlights div,
+  .work-card,
+  .role-projects > div,
+  .availability,
+  .tags li,
+  .contact-links > * {
+    padding: 2pt;
+    background: transparent;
+    color: black;
+  }
+  .highlights strong,
+  .timeline h3,
+  .credentials h3,
+  .card-copy h3,
+  .role-projects h4 {
+    font-size: 9pt;
+  }
+  .editorial::before,
+  .contact-panel h2 em {
+    color: black;
+  }
+  .contact-panel,
+  .showcase {
+    background: white;
+    color: black;
+    padding: 0;
+  }
+  .timeline {
+    gap: 4pt;
+  }
+  .timeline-entry {
+    padding-inline-start: 0;
+  }
+  .timeline-entry::before {
+    display: none;
+  }
+  .role-projects,
+  .achievements,
+  .card-description,
+  .card-copy h3,
+  .card-copy,
+  .skills > div + div {
+    margin-block: 3pt;
+    padding-block: 0;
+  }
+  .work-grid {
+    column-count: 3;
+    column-gap: 8pt;
+  }
+  .work-card {
+    display: block;
+    break-inside: avoid;
+    margin-block-end: 3pt;
+  }
+  .tags li {
+    font-size: 7pt;
+  }
+  .contact-links {
+    display: block;
+  }
+  .contact-links > * {
+    display: inline;
+  }
+  .contact-links a[href]::after {
+    content: ' (' attr(href) ') ';
+  }
+}
