@@ -9,3 +9,6 @@ The initial lockfile resolves Node 22 with Vite 7, React 19, React Router 6.30, 
 vite-react-ssg 0.9. The renderer receives the same base path as Vite assets.
 Its React Helmet dependency declares a React 18 peer range. The app generates document
 metadata during finalization, and runtime tests cover hydration on React 19.
+
+Use Terser for production minification. It keeps the restored editorial layout and
+localized CV copy within the 150 KB gzip JavaScript budget.

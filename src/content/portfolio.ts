@@ -3,6 +3,8 @@ import type { MessageKey } from '../i18n/locales';
 export const profile = {
   name: 'RATNESHWAR PAL',
   initials: 'RP',
+  years: 11,
+  productLines: 4,
   city: 'Bengaluru',
   country: 'India',
   email: 'ratneshxc@gmail.com',
@@ -18,7 +20,10 @@ interface Period {
 interface Work extends Period {
   id: string;
   title: string;
+  titleKey?: MessageKey;
   subtitle?: MessageKey;
+  category: MessageKey;
+  tags: readonly string[];
   achievements: readonly MessageKey[];
   confidential: true;
 }
@@ -29,7 +34,9 @@ export const work: readonly Work[] = [
     title: 'AgenticAssort',
     start: '2026-02-01',
     end: null,
-    subtitle: 'agentCat',
+    subtitle: 'agentSubtitle',
+    category: 'agentCat',
+    tags: ['TypeScript', 'Spec Kit', '@designTokens'],
     achievements: ['agentDesc', 'agentRealtime', 'agentFrontend', 'agentWorkflow', 'agentReview'],
     confidential: true,
   },
@@ -38,7 +45,9 @@ export const work: readonly Work[] = [
     title: 'MondaySmart',
     start: '2023-02-01',
     end: '2026-02-01',
-    subtitle: 'mondayCat',
+    subtitle: 'mondaySubtitle',
+    category: 'mondayCat',
+    tags: ['React', '@configDriven', '@architectureTag'],
     achievements: ['mondayDesc', 'mondayPatterns'],
     confidential: true,
   },
@@ -47,18 +56,46 @@ export const work: readonly Work[] = [
     title: 'Demo Tool',
     start: '2022-04-01',
     end: '2023-02-01',
+    category: 'demoCat',
+    tags: ['React', 'Python', 'Google Sheets'],
     achievements: ['demoDesc', 'demoFilters'],
     confidential: true,
   },
   {
-    id: 'testsmart',
-    title: 'TestSmart',
-    start: '2021-11-01',
-    end: '2022-04-01',
-    achievements: ['testShort'],
+    id: 'paypal',
+    title: 'PayPal',
+    titleKey: 'paypalTitle',
+    start: '2020-07-01',
+    end: '2021-11-01',
+    category: 'paypalCat',
+    tags: ['@templates', '@languages', 'Jenkins'],
+    achievements: ['paypal1', 'paypal2'],
+    confidential: true,
+  },
+  {
+    id: 'mobile',
+    title: 'Neo91 & Antwak Learning',
+    start: '2019-09-01',
+    end: '2020-07-01',
+    category: 'mobileCat',
+    tags: ['React Native', 'Node.js', 'PostgreSQL'],
+    achievements: ['dsbl1', 'dsbl2'],
+    confidential: true,
+  },
+  {
+    id: 'healthcare',
+    title: 'ZingUpLife',
+    titleKey: 'healthTitle',
+    start: '2015-09-01',
+    end: '2019-09-01',
+    category: 'healthCat',
+    tags: ['React Native', 'MongoDB', 'REST APIs'],
+    achievements: ['pratian1', 'pratian3'],
     confidential: true,
   },
 ];
+
+export const testSmart = { title: 'TestSmart', start: '2021-11-01', end: '2022-04-01' };
 
 interface Role extends Period {
   id: string;
@@ -76,7 +113,7 @@ export const experience: readonly Role[] = [
     start: '2021-11-01',
     end: null,
     achievements: ['impact1', 'impact2'],
-    highlights: ['agentic-assort', 'mondaysmart', 'demo-tool', 'testsmart'],
+    highlights: ['agentic-assort', 'mondaysmart', 'demo-tool'],
   },
   {
     id: 'accion',

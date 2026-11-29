@@ -3,8 +3,9 @@ import AxeBuilder from '@axe-core/playwright';
 
 test('renders the editorial hierarchy and navigates by keyboard', async ({ page }) => {
   await page.goto('/en/');
-  await expect(page.locator('h1')).toContainText('Lead Full-Stack Engineer | Technical Lead');
-  await expect(page.locator('.work-card')).toHaveCount(4);
+  await expect(page.locator('h1')).toContainText('configuration-driven platforms.');
+  await expect(page.locator('.work-card')).toHaveCount(6);
+  await expect(page.locator('.profile .stats')).toContainText('Product lines');
   await page.keyboard.press('Tab');
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
   await page.getByRole('navigation', { name: 'Main navigation' }).getByText('Experience').click();
@@ -93,10 +94,11 @@ test('matches the desktop profile and work grid proportions', async ({ page }) =
   expect(profile?.x).toBeCloseTo(804, 0);
   expect(profile?.width).toBeCloseTo(396, 0);
   expect(profile?.y).toBeCloseTo(153, 0);
-  const [first, second] = await page
+  const [first, second, third] = await page
     .locator('.work-card')
     .evaluateAll((cards) => cards.slice(0, 3).map((card) => card.getBoundingClientRect().top));
   expect(first).toBe(second);
+  expect(second).toBe(third);
 });
 
 test('detects the browser language and retains referral and section on entry', async ({

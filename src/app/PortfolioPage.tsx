@@ -74,7 +74,7 @@ function Portfolio({ locale }: { locale: Locale }) {
     document.documentElement.dir = locales[locale].dir;
     const meta = {
       title: profile.name + ' · ' + t('role'),
-      description: t('summary'),
+      description: t('summary') + ' ' + t('summaryDetails'),
     };
     document.title = meta.title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);

@@ -6,7 +6,9 @@ export function About({ t }: { t: Translate }) {
       <h2 className="eyebrow" id="about-title">
         {t('professionalSummary')}
       </h2>
-      <p>{t('summary')}</p>
+      <p>
+        {t('summary')} {t('summaryDetails')}
+      </p>
     </section>
   );
 }

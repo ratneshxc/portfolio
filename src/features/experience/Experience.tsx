@@ -1,4 +1,4 @@
-import { experience, work } from '../../content/portfolio';
+import { experience, testSmart, work } from '../../content/portfolio';
 import type { Translate } from '../../i18n/config';
 import { monthLabel } from '../../i18n/format';
 import type { Locale } from '../../i18n/locales';
@@ -76,6 +76,15 @@ export function Experience({ t, locale }: { t: Translate; locale: Locale }) {
                     </div>
                   );
                 })}
+                <div>
+                  <p className="date">
+                    <Dates start={testSmart.start} end={testSmart.end} locale={locale} t={t} />
+                  </p>
+                  <h4>
+                    <bdi>{testSmart.title}</bdi>
+                  </h4>
+                  <p>{t('testShort')}</p>
+                </div>
               </div>
             )}
           </li>

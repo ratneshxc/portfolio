@@ -18,7 +18,7 @@ describe('portfolio component contracts', () => {
     it('renders accessible ' + locale + ' sections', async () => {
       const { container } = renderPortfolio('/' + locale + '/');
       expect(screen.getByRole('heading', { level: 1 })).toBeTruthy();
-      expect(screen.getAllByRole('article')).toHaveLength(4);
+      expect(screen.getAllByRole('article')).toHaveLength(6);
       expect(
         (await axe(container, { rules: { 'color-contrast': { enabled: false } } })).violations,
       ).toEqual([]);

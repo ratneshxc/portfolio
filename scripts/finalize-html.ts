@@ -80,7 +80,7 @@ for (const locale of localeCodes) {
   const file = 'dist/' + locale + '/index.html';
   const t = makeTranslator(locale);
   const title = profile.name + ' · ' + t('role');
-  const description = t('summary');
+  const description = t('summary') + ' ' + t('summaryDetails');
   const image = publicUrl(base + 'og/' + locale + '.png');
   const person = {
     '@context': 'https://schema.org',

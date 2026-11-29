@@ -64,6 +64,7 @@
     "prettier": "^3.5.0",
     "style-dictionary": "^4.4.0",
     "tailwindcss": "^4.1.0",
+    "terser": "^5.51.4",
     "tsx": "^4.19.0",
     "typescript": "^5.8.0",
     "typescript-eslint": "^8.0.0",

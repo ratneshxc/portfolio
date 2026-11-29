@@ -310,6 +310,9 @@ em {
   margin-block-start: var(--space-5);
   font-size: 1.4375rem;
 }
+.profile-display-name {
+  text-transform: capitalize;
+}
 .profile-role {
   margin-block-start: var(--space-1);
   color: var(--ds-sys-inverse-muted);
@@ -504,11 +507,12 @@ em {
 }
 .work-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--ds-sys-layout-card-gap);
 }
 .work-card {
   display: grid;
+  grid-template-rows: auto 1fr;
   min-inline-size: 0;
   overflow: hidden;
   border: var(--line) solid var(--ds-sys-border);

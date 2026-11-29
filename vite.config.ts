@@ -9,6 +9,7 @@ export default defineConfig(({ mode, isPreview }) => {
   const env = loadEnv(mode, process.cwd(), '');
   return {
     base: env.BASE_URL || '/',
+    build: { minify: 'terser' },
     appType: isPreview ? 'mpa' : 'spa',
     plugins: [
       react(),

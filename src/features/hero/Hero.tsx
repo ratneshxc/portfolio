@@ -12,7 +12,12 @@ export function Hero({ t, locale }: { t: Translate; locale: Locale }) {
             {profile.city}, {profile.country}
           </bdi>
         </p>
-        <h1 id="hero-title">{t('role')}</h1>
+        <h1 id="hero-title">
+          {t('heroStart')} <em>{t('heroAccent')}</em>
+          {locale === 'en' ? ' ' : ''}
+          {t('heroEnd')}
+        </h1>
+        <p className="hero-summary">{t('summary')}</p>
         <PrimaryActions locale={locale} t={t} />
       </div>
       <div className="profile">
@@ -20,8 +25,19 @@ export function Hero({ t, locale }: { t: Translate; locale: Locale }) {
           {profile.initials}
         </div>
         <p className="profile-name">
-          <bdi>{profile.name}</bdi>
+          <bdi className="profile-display-name">{profile.name.toLowerCase()}</bdi>
         </p>
+        <p className="profile-role">{t('role')}</p>
+        <dl className="stats">
+          <div>
+            <dt>{t('years')}</dt>
+            <dd>{profile.years}+</dd>
+          </div>
+          <div>
+            <dt>{t('productLines')}</dt>
+            <dd>{profile.productLines}</dd>
+          </div>
+        </dl>
       </div>
     </section>
   );
