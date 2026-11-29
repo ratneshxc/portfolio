@@ -27,6 +27,6 @@ describe('release content checks', () => {
   it('rejects a release with incomplete public assets', () => {
     const result = checkContent(true);
     expect(result.status).toBe(1);
-    expect(result.stderr).toContain('VITE_CV_EN');
+    expect(result.stderr).toContain('VITE_GITHUB_REPO');
   });
 });

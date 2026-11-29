@@ -8,14 +8,11 @@ export function Contact({ t }: { t: Translate }) {
     <section className="container" id="contact" aria-labelledby="contact-title">
       <div className="contact-panel">
         <div>
-          <h2 id="contact-title">
-            {t('contactStart')} <em>{t('contactAccent')}</em>
-          </h2>
+          <h2 id="contact-title">{t('contact')}</h2>
           <p>
             <bdi>
               {profile.city}, {profile.country}
-            </bdi>{' '}
-            · {t('availability')}
+            </bdi>
           </p>
         </div>
         <div className="contact-links">

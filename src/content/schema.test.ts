@@ -27,14 +27,14 @@ describe('publication content', () => {
   it('maps each timeline highlight to a selected-work card', () => {
     for (const role of experience)
       for (const id of role.highlights ?? []) {
-        expect(work.find((entry) => entry.id === id)?.short).toBeDefined();
+        expect(work.find((entry) => entry.id === id)?.achievements.length).toBeGreaterThan(0);
       }
   });
 });
 
 it('validates the public profile and confidential work records', () => {
   expect(profileSchema.safeParse(profile).success).toBe(true);
-  expect(profileSchema.safeParse({ ...profile, peak: profile.team - 1 }).success).toBe(false);
+  expect(profileSchema.safeParse({ ...profile, github: 'not a URL' }).success).toBe(false);
   expect(educationSchema.safeParse(education).success).toBe(true);
   for (const entry of experience) expect(experienceSchema.safeParse(entry).success).toBe(true);
   for (const entry of work) {

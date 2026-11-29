@@ -7,23 +7,15 @@ export const periodSchema = z
 export const idSchema = z.string().regex(/^[a-z][a-z0-9-]*$/);
 export const httpsUrl = z.url({ protocol: /^https$/ });
 
-export const profileSchema = z
-  .object({
-    name: z.string().min(1),
-    city: z.string().min(1),
-    country: z.string().min(1),
-    email: z.email(),
-    phone: z.string().regex(/^\+[0-9 ]+$/),
-    linkedin: httpsUrl,
-    years: z.number().int().positive(),
-    team: z.number().int().positive(),
-    peak: z.number().int().positive(),
-    onboarding: z.string().regex(/^\d+–\d+$/),
-    onboardingTarget: z.number().int().positive(),
-    deliveryWeeks: z.number().int().positive(),
-    deliveryDays: z.string().regex(/^\d+–\d+$/),
-  })
-  .refine(({ peak, team }) => peak >= team, 'Peak team size cannot be lower than current size');
+export const profileSchema = z.object({
+  name: z.string().min(1),
+  city: z.string().min(1),
+  country: z.string().min(1),
+  email: z.email(),
+  phone: z.string().regex(/^\+[0-9 ]+$/),
+  linkedin: httpsUrl,
+  github: httpsUrl,
+});
 
 export const experienceSchema = z
   .object({

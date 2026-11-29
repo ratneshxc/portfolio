@@ -1,12 +1,12 @@
 import { access } from 'node:fs/promises';
 import { loadEnv } from 'vite';
 import { z } from 'zod';
-import { education, experience, profile, testSmart, work } from '../src/content/portfolio';
+import { englishCvPath } from '../src/content/public-assets';
+import { education, experience, profile, work } from '../src/content/portfolio';
 import {
   educationSchema,
   experienceSchema,
   httpsUrl,
-  periodSchema,
   profileSchema,
   workSchema,
 } from '../src/content/schema';
@@ -22,17 +22,16 @@ for (const entry of [...experience, ...work]) {
   if (ids.has(entry.id)) throw new Error('Duplicate ID: ' + entry.id);
   ids.add(entry.id);
 }
-periodSchema.parse(testSmart);
 for (const entry of experience) {
   for (const id of entry.highlights ?? []) {
     if (!work.some((project) => project.id === id)) throw new Error('Unknown project: ' + id);
   }
 }
-const required = ['VITE_SITE_URL', 'VITE_GITHUB_PROFILE', 'VITE_GITHUB_REPO', 'VITE_CV_EN'];
+const required = ['VITE_SITE_URL', 'VITE_GITHUB_REPO'];
 const pending = required.filter((key) => !env[key]);
-for (const key of required.slice(0, 3)) if (env[key]) httpsUrl.parse(env[key]);
+for (const key of [...required, 'VITE_GITHUB_PROFILE']) if (env[key]) httpsUrl.parse(env[key]);
 for (const key of ['VITE_CV_EN', 'VITE_CV_FR', 'VITE_CV_AR']) {
-  const path = env[key];
+  const path = env[key] || (key === 'VITE_CV_EN' ? englishCvPath : undefined);
   if (path) {
     if (!/^cv\/[a-zA-Z0-9._-]+\.pdf$/.test(path)) throw new Error('Invalid CV path: ' + key);
     await access('public/' + path);

@@ -41,8 +41,8 @@ npm exec --yes --package=node@22 --package=pnpm@10.34.9 -- npm run dev
 This uses Node 22 for the command and keeps your terminal's default Node installation.
 
 The optional settings in [.env.example](.env.example) take only public values.
-When approved CV and GitHub links are pending, the corresponding actions appear
-disabled in the preview.
+The supplied English CV is bundled and serves as the fallback for French and Arabic.
+The GitHub profile link comes from the CV. The source repository link is configured separately.
 
 ## Verify a clean checkout
 
@@ -78,6 +78,5 @@ Use Conventional Commits. To activate local commit hooks run
 
 ## Release status
 
-The public Pages URL, GitHub profile and repository destinations, and approved CV files are
-release inputs. Add the live site URL, and current public check links to this README once those entries have been verified.
+The public Pages URL and GitHub source repository URL are release inputs. Add the live site URL, and current public check links to this README once those entries have been verified.
 The included captures show the local preview.
