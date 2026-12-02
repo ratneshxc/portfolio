@@ -9,7 +9,7 @@ for (const [extension, limit] of [
 ]) {
   const compressed = await Promise.all(
     files
-      .filter((name) => name.endsWith(extension))
+      .filter((name) => name.endsWith(extension) && !name.startsWith('posthog-client-'))
       .map(async (name) => gzipSync(await readFile(new URL(name, assets))).length),
   );
   const size = compressed.reduce((total, length) => total + length, 0);

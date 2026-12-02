@@ -1,3 +1,4 @@
+import { AnalyticsConsent } from '../analytics/AnalyticsConsent';
 import { ArrowUpRight } from 'lucide-react';
 import { repository } from '../../content/cv';
 import { profile } from '../../content/portfolio';
@@ -15,6 +16,7 @@ export function Footer({ t }: { t: Translate }) {
           {t('source')} <ArrowUpRight aria-hidden="true" />
         </ExternalLink>
       </div>
+      <AnalyticsConsent t={t} />
     </footer>
   );
 }

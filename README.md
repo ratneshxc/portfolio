@@ -80,3 +80,17 @@ Use Conventional Commits. To activate local commit hooks run
 
 The public Pages URL and GitHub source repository URL are release inputs. Add the live site URL, and current public check links to this README once those entries have been verified.
 The included captures show the local preview.
+
+## Optional PostHog analytics
+
+Set `VITE_POSTHOG_PROJECT_TOKEN` and `VITE_POSTHOG_HOST` in `.env.local` for local
+testing, or as GitHub Pages environment variables for a deployed build. Use the PostHog
+project token and your US or EU Cloud ingestion host. Enable recording in the PostHog
+project’s Session Replay settings.
+
+Open **Analytics preferences** in the footer and choose **Allow analytics and replay**.
+Switch languages or download the CV, then inspect **Activity** for the initial
+`$pageview` and the action events. Event details include browser, OS, and device
+properties. With GeoIP enrichment enabled, inspect the country, region and city fields
+that PostHog can infer from the connection. Check **Session Replay** for the masked replay.
+Consent applies to the current page visit and clears on reload.

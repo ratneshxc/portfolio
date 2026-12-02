@@ -1,6 +1,7 @@
 <!--
 Sync Impact Report
-Version change: unratified scaffold → 1.0.0
+Version change: 1.0.0 → 1.1.0
+Modified principle: Privacy and Security by Design expands consented analytics to PostHog.
 Principles established: Static and Layered Architecture, Verified and Localized
 Content, Token-Driven Design, Accessible and Performant by Default, and
 Privacy and Security by Design.
@@ -70,10 +71,12 @@ documented. External links MUST use `noopener noreferrer`.
 
 Contact MUST default to email and profile links. If enabled, an external contact form MUST
 validate input on both sides, apply spam controls, and avoid logging personal information.
-Analytics MUST be opt-in at deployment and cookieless, with collection limited to locale
-selection, CV downloads, outbound profile clicks, and CV referral visits. Third-party scripts
-MUST be covered by the content security policy, and any future tracking that requires consent
-MUST stay disabled until that consent is obtained.
+Analytics MUST be opt-in at deployment and cookieless. The basic analytics endpoint is
+limited to locale selection, CV downloads, outbound profile clicks, and CV referral visits.
+When the visitor explicitly opts into PostHog, analytics MAY additionally collect an initial
+pageview, approximate IP-derived location, browser and device properties, and a masked replay.
+Replay MUST mask inputs and page text, block the contact section, and allow the visitor to stop
+collection. Third-party origins MUST be covered by content security policy.
 
 ## Engineering Constraints
 
@@ -118,4 +121,4 @@ owner MUST approve amendments before they take effect. Each amendment MUST updat
 and last-amended date. Increment MAJOR for incompatible changes or removals, MINOR for new
 principles or material additions, and PATCH for clarifications without policy changes.
 
-**Version**: 1.0.0 | **Ratified**: 2026-11-28 | **Last Amended**: 2026-11-28
+**Version**: 1.1.0 | **Ratified**: 2026-11-28 | **Last Amended**: 2026-12-02
