@@ -108,5 +108,6 @@
   "analyticsNotice": "Autorisez PostHog à enregistrer vos interactions et une rediffusion masquée de cette visite. Il reçoit aussi des informations sur votre navigateur et votre appareil et estime votre position à partir de votre adresse IP. Vous pouvez arrêter l’enregistrement ici à tout moment.",
   "analyticsOn": "Autoriser l’analyse et la rediffusion",
   "analyticsOff": "Arrêter l’analyse et la rediffusion",
-  "analyticsError": "L’analyse n’a pas pu démarrer."
+  "analyticsError": "L’analyse n’a pas pu démarrer.",
+  "analyticsDecline": "Refuser"
 }

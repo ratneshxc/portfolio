@@ -88,9 +88,9 @@ testing, or as GitHub Pages environment variables for a deployed build. Use the 
 project token and your US or EU Cloud ingestion host. Enable recording in the PostHog
 project’s Session Replay settings.
 
-Open **Analytics preferences** in the footer and choose **Allow analytics and replay**.
+Choose **Allow analytics and replay** in the prompt or under **Analytics preferences** in the bottom corner.
 Switch languages or download the CV, then inspect **Activity** for the initial
 `$pageview` and the action events. Event details include browser, OS, and device
 properties. With GeoIP enrichment enabled, inspect the country, region and city fields
 that PostHog can infer from the connection. Check **Session Replay** for the masked replay.
-Consent applies to the current page visit and clears on reload.
+Consent is remembered in the current browser tab across reloads. Use **Analytics preferences** to change it.

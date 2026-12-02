@@ -9,6 +9,7 @@ export default defineConfig(({ mode, isPreview }) => {
   const env = loadEnv(mode, process.cwd(), '');
   return {
     base: env.BASE_URL || '/',
+    envPrefix: ['VITE_', 'RN_POSTHOG_PROJECT_TOKEN', 'RN_POSTHOG_HOST'],
     build: { minify: 'terser' },
     appType: isPreview ? 'mpa' : 'spa',
     plugins: [

@@ -108,5 +108,6 @@
   "analyticsNotice": "Allow PostHog to record interactions and a masked replay of this visit. It also receives browser and device details and estimates location from your IP address. You can stop recording here at any time.",
   "analyticsOn": "Allow analytics and replay",
   "analyticsOff": "Stop analytics and replay",
-  "analyticsError": "Analytics could not start."
+  "analyticsError": "Analytics could not start.",
+  "analyticsDecline": "Decline"
 }

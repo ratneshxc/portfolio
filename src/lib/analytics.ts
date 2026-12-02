@@ -45,7 +45,7 @@ export async function enableAnalytics() {
     const { startPostHog } = await import('./posthog-client');
     if (current !== generation) return;
     client = startPostHog(config);
-    client.capture('$pageview', { $geoip_disable: false });
+    client.capture('$pageview', { $geoip_disable: false }, { send_instantly: true });
     if (new URLSearchParams(window.location.search).get('ref') === 'cv') track('cv-referral');
   } catch {
     if (current === generation) {

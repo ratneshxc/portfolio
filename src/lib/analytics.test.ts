@@ -29,7 +29,11 @@ it('initializes replay and captures events only during the opt-in visit', async 
     }),
   );
   expect(sdk.startSessionRecording).toHaveBeenCalledOnce();
-  expect(sdk.capture).toHaveBeenCalledWith('$pageview', { $geoip_disable: false });
+  expect(sdk.capture).toHaveBeenCalledWith(
+    '$pageview',
+    { $geoip_disable: false },
+    { send_instantly: true },
+  );
   track('download');
   expect(sdk.capture).toHaveBeenLastCalledWith(
     'download',
