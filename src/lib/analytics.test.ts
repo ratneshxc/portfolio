@@ -11,8 +11,8 @@ const sdk = vi.hoisted(() => ({
 vi.mock('posthog-js', () => ({ default: sdk }));
 
 it('initializes replay and captures events only during the opt-in visit', async () => {
-  vi.stubEnv('VITE_POSTHOG_PROJECT_TOKEN', 'phc_test');
-  vi.stubEnv('VITE_POSTHOG_HOST', 'https://us.i.posthog.com');
+  vi.stubEnv('RN_POSTHOG_PROJECT_TOKEN', 'phc_test');
+  vi.stubEnv('RN_POSTHOG_HOST', 'https://us.i.posthog.com');
   const { disableAnalytics, enableAnalytics, track } = await import('./analytics');
   track('download');
   expect(sdk.init).not.toHaveBeenCalled();

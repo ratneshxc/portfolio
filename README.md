@@ -83,7 +83,7 @@ The included captures show the local preview.
 
 ## Optional PostHog analytics
 
-Set `VITE_POSTHOG_PROJECT_TOKEN` and `VITE_POSTHOG_HOST` in `.env.local` for local
+Set `RN_POSTHOG_PROJECT_TOKEN` and `RN_POSTHOG_HOST` in `.env.local` for local
 testing, or as GitHub Pages environment variables for a deployed build. Use the PostHog
 project token and your US or EU Cloud ingestion host. Enable recording in the PostHog
 project’s Session Replay settings.

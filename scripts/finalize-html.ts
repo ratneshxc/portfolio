@@ -56,7 +56,7 @@ function addCsp(html: string) {
   const endpoint = env.VITE_ANALYTICS_ENDPOINT;
   const analyticsOrigin =
     endpoint && endpoint.startsWith('https://') ? ' ' + new URL(endpoint).origin : '';
-  const posthog = posthogConfig(env.VITE_POSTHOG_PROJECT_TOKEN, env.VITE_POSTHOG_HOST);
+  const posthog = posthogConfig(env.RN_POSTHOG_PROJECT_TOKEN, env.RN_POSTHOG_HOST);
   const policy =
     "default-src 'self'; script-src 'self' " +
     hashes.join(' ') +

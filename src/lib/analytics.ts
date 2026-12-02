@@ -31,8 +31,8 @@ let enabled = false;
 let generation = 0;
 let client: ReturnType<typeof import('./posthog-client').startPostHog> | undefined;
 const config = posthogConfig(
-  import.meta.env.VITE_POSTHOG_PROJECT_TOKEN,
-  import.meta.env.VITE_POSTHOG_HOST,
+  import.meta.env.RN_POSTHOG_PROJECT_TOKEN,
+  import.meta.env.RN_POSTHOG_HOST,
 );
 
 export const hasPostHog = Boolean(config);

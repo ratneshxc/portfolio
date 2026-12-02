@@ -71,7 +71,7 @@ describe('portfolio component contracts', () => {
 
 it('records a single referral and leaves primary actions independent of telemetry', async () => {
   vi.resetModules();
-  vi.stubEnv('VITE_POSTHOG_PROJECT_TOKEN', '');
+  vi.stubEnv('RN_POSTHOG_PROJECT_TOKEN', '');
   vi.stubEnv('VITE_ANALYTICS_ENDPOINT', 'https://example.com/event');
   const fetch = vi.fn().mockRejectedValue(new Error('offline'));
   vi.stubGlobal('fetch', fetch);
