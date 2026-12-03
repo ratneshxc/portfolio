@@ -30,7 +30,7 @@ jobs:
       RN_POSTHOG_HOST: ${{ vars.RN_POSTHOG_HOST }}
       CI_STRICT_PLACEHOLDERS: 'true'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
