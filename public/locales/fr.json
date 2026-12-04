@@ -105,9 +105,8 @@
   "summaryDetails": "Expert en React, TypeScript, Node.js, systèmes de design et plateformes multi-clients configurables. Je développe actuellement des produits d’IA agentique avec LangGraph et FastAPI.",
   "productLines": "Gammes de produits",
   "analyticsPrivacy": "Préférences d’analyse",
-  "analyticsNotice": "Autorisez PostHog à enregistrer vos interactions et une rediffusion masquée de cette visite. Il reçoit aussi des informations sur votre navigateur et votre appareil et estime votre position à partir de votre adresse IP. Vous pouvez arrêter l’enregistrement ici à tout moment.",
-  "analyticsOn": "Autoriser l’analyse et la rediffusion",
-  "analyticsOff": "Arrêter l’analyse et la rediffusion",
-  "analyticsError": "L’analyse n’a pas pu démarrer.",
-  "analyticsDecline": "Refuser"
+  "analyticsNotice": "Ce site utilise une analyse sans cookies pour mesurer les visites et certaines interactions, avec des informations sur le navigateur, l’appareil et la localisation approximative déduite de l’adresse IP. Une rediffusion masquée de la visite est facultative.",
+  "analyticsOn": "Autoriser la rediffusion",
+  "analyticsOff": "Arrêter la rediffusion",
+  "analyticsError": "L’analyse n’a pas pu démarrer."
 }

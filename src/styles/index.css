@@ -813,30 +813,11 @@ em {
   border: var(--line) solid var(--ds-sys-edge);
 }
 
-.analytics-prompt {
-  position: fixed;
-  z-index: 5;
-  inset-inline: var(--space-4);
-  inset-block-end: var(--space-4);
-  max-inline-size: 36rem;
-  margin-inline: auto;
-  padding: var(--space-4);
-  border: var(--line) solid var(--ds-sys-border);
-  border-radius: var(--ds-sys-layout-radius-card);
-  background: var(--ds-sys-bg);
-  color: var(--ds-sys-text);
-}
-
 .analytics-actions {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
   margin-block-start: var(--space-2);
-}
-
-.analytics-prompt h2 {
-  margin-block-end: var(--space-2);
-  font-weight: 750;
 }
 
 .analytics-settings {

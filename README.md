@@ -83,14 +83,12 @@ The included captures show the local preview.
 
 ## Optional PostHog analytics
 
-Set `RN_POSTHOG_PROJECT_TOKEN` and `RN_POSTHOG_HOST` in `.env.local` for local
-testing, or as GitHub Pages environment variables for a deployed build. Use the PostHog
-project token and your US or EU Cloud ingestion host. Enable recording in the PostHog
-project’s Session Replay settings.
+PostHog is disabled in development and on localhost, including local production previews. For a deployed
+build, set `RN_POSTHOG_PROJECT_TOKEN` and `RN_POSTHOG_HOST` as GitHub Pages
+environment variables. Use the PostHog project token and your US or EU Cloud
+ingestion host. Enable recording in the PostHog project’s Session Replay settings.
 
-Choose **Allow analytics and replay** in the prompt or under **Analytics preferences** in the bottom corner.
-Switch languages or download the CV, then inspect **Activity** for the initial
-`$pageview` and the action events. Event details include browser, OS, and device
-properties. With GeoIP enrichment enabled, inspect the country, region and city fields
-that PostHog can infer from the connection. Check **Session Replay** for the masked replay.
-Consent is remembered in the current browser tab across reloads. Use **Analytics preferences** to change it.
+On the deployed site, configured PostHog sends an initial pageview and supported
+action events automatically. Open **Analytics preferences** and select
+**Allow session replay** to opt in to masked replay. You can stop replay from the
+same control. The replay choice is remembered in the current tab across reloads.

@@ -113,7 +113,7 @@ The owner can optionally measure portfolio visits from the CV and use of its pri
 
 1. **Given** the default configuration, **when** visitors open the site or use its actions, **then** no analytics data is sent and no tracking cookies are set.
 2. **Given** cookieless analytics is enabled, **when** a CV referral visit, locale selection, CV download, or outbound GitHub or LinkedIn click occurs, **then** only the configured event is recorded without contact details or other personal data.
-3. **Given** PostHog is configured, **when** a visitor opts in, **then** events and masked replay start and approximate location and device properties can be inspected. Withdrawing consent stops further recording.
+3. **Given** PostHog is configured, **when** a visitor opens the site, **then** event tracking starts automatically. Masked replay starts only by explicit opt-in. Withdrawing replay permission stops replay while event tracking continues.
 
 ### Edge Cases
 
@@ -139,7 +139,7 @@ The owner can optionally measure portfolio visits from the CV and use of its pri
 - **FR-009** — Offer light, dark, and system modes with System as the default. Apply the resolved theme before first paint, remember explicit choices, and follow device changes in System mode. Use a shared Editorial layout with the brief's dark palette.
 - **FR-010** — Provide a print layout with a light palette, readable CV content, visible destination URLs, and suppressed navigation and switchers.
 - **FR-011** — Serve indexable content per locale with localized titles, descriptions and social previews, canonical and alternate links, a sitemap, crawler directives, profile structured data, and site icons. Provide localized missing-page and failure recovery.
-- **FR-012** — Disable analytics by default. Keep basic analytics cookieless and limited to locale choice, CV download, GitHub and LinkedIn outbound click, and CV referral. When PostHog is configured, explicit visitor opt-in enables an initial pageview, approximate IP-derived location, browser and device properties, and masked replay. Allow the visitor to stop collection.
+- **FR-012** — Disable analytics by default. Keep basic analytics cookieless and limited to locale choice, CV download, GitHub and LinkedIn outbound click, and CV referral. When PostHog is configured, automatically send an initial pageview and the supported events with approximate IP-derived location and browser and device properties. Require explicit consent for masked replay and let visitors stop replay.
 - **FR-013** — Keep verified facts and localized descriptions independently editable. Validate content and translation completeness before publishing. Report pending inputs in previews, block release builds with unresolved placeholders, and identify unreviewed French or Arabic drafts in the maintenance documentation.
 - **FR-014** — Publish the portfolio source with a README covering the live site, setup, locale and theme screenshots, and contribution guidance. Document how to add or update experience, projects, and languages in under five steps per workflow and how to keep CV links and downloads aligned.
 - **FR-015** — Meet WCAG 2.2 AA in every launch language and both resolved themes. Support keyboard operation, visible focus, screen reader navigation, reduced motion, and forced colors. Buttons and switchers must have at least 44 × 44 px targets.

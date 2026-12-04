@@ -28,39 +28,35 @@ export function track(event: AnalyticsEvent) {
 }
 
 let enabled = false;
-let generation = 0;
 let client: ReturnType<typeof import('./posthog-client').startPostHog> | undefined;
-const config = posthogConfig(
-  import.meta.env.RN_POSTHOG_PROJECT_TOKEN,
-  import.meta.env.RN_POSTHOG_HOST,
-);
+const localHost =
+  typeof location !== 'undefined' &&
+  /^(?:localhost\.?|.+\.localhost\.?|127(?:\.\d{1,3}){3}|0\.0\.0\.0|\[::1\])$/i.test(
+    location.hostname,
+  );
+const config =
+  import.meta.env.DEV || localHost
+    ? undefined
+    : posthogConfig(import.meta.env.RN_POSTHOG_PROJECT_TOKEN, import.meta.env.RN_POSTHOG_HOST);
 
 export const hasPostHog = Boolean(config);
 
-export async function enableAnalytics() {
+export async function enableAnalytics(replay = false) {
   if (!config || enabled) return;
   enabled = true;
-  const current = ++generation;
   try {
     const { startPostHog } = await import('./posthog-client');
-    if (current !== generation) return;
-    client = startPostHog(config);
+    client = startPostHog(config, replay);
     client.capture('$pageview', { $geoip_disable: false }, { send_instantly: true });
     if (new URLSearchParams(window.location.search).get('ref') === 'cv') track('cv-referral');
   } catch {
-    if (current === generation) {
-      enabled = false;
-      client = undefined;
-    }
+    enabled = false;
+    client = undefined;
     throw new Error('Analytics could not start');
   }
 }
 
-export function disableAnalytics() {
-  enabled = false;
-  generation++;
-  client?.stopSessionRecording();
-  client?.opt_out_capturing();
-  client = undefined;
-  referralRecorded = false;
+export function setReplayEnabled(replay: boolean) {
+  if (replay) client?.startSessionRecording();
+  else client?.stopSessionRecording();
 }

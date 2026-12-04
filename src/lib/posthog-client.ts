@@ -5,7 +5,7 @@ import type { posthogConfig } from './posthog-config';
 type Config = NonNullable<ReturnType<typeof posthogConfig>>;
 const allowedEvents = new Set<string>(['$pageview', '$snapshot', ...analyticsEvents]);
 
-export function startPostHog(config: Config) {
+export function startPostHog(config: Config, replay: boolean) {
   posthog.init(config.token, {
     api_host: config.api,
     defaults: '2026-08-30',
@@ -48,7 +48,6 @@ export function startPostHog(config: Config) {
       return event;
     },
   });
-  posthog.opt_in_capturing({ captureEventName: false });
-  posthog.startSessionRecording();
+  if (replay) posthog.startSessionRecording();
   return posthog;
 }

@@ -105,9 +105,8 @@
   "summaryDetails": "Expert in React, TypeScript, Node.js, design systems, and configurable multi-client platforms. Now building Agentic AI products with LangGraph and FastAPI.",
   "productLines": "Product lines",
   "analyticsPrivacy": "Analytics preferences",
-  "analyticsNotice": "Allow PostHog to record interactions and a masked replay of this visit. It also receives browser and device details and estimates location from your IP address. You can stop recording here at any time.",
-  "analyticsOn": "Allow analytics and replay",
-  "analyticsOff": "Stop analytics and replay",
-  "analyticsError": "Analytics could not start.",
-  "analyticsDecline": "Decline"
+  "analyticsNotice": "This site uses cookieless analytics to record visits and selected interactions, with browser and device details and approximate IP-based location. A masked replay of this visit is optional.",
+  "analyticsOn": "Allow session replay",
+  "analyticsOff": "Stop session replay",
+  "analyticsError": "Analytics could not start."
 }
